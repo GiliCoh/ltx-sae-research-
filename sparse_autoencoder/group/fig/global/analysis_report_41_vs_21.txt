@@ -1,0 +1,28 @@
+Contrastive Analysis Report
+Video A ID: 41 | Path: /mnt/new_groups/azencot_group/LTX-video/video/41/
+Video B ID: 21 | Path: /mnt/new_groups/azencot_group/LTX-video/video/21/
+Timestep: 0.42 | K: 128
+============================================================
+
+Layer 0:
+  [Error] Skipping layer 0: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group00_deltas.pt
+Layer 1:
+  [Error] Skipping layer 1: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group01_deltas.pt
+Layer 2:
+  [Error] Skipping layer 2: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group02_deltas.pt
+Layer 4:
+  [Error] Skipping layer 4: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group04_deltas.pt
+Layer 5:
+  [Error] Skipping layer 5: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group05_deltas.pt
+Layer 6:
+  [Error] Skipping layer 6: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group06_deltas.pt
+Layer 7:
+  [Error] Skipping layer 7: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group07_deltas.pt
+Layer 8:
+  [Error] Skipping layer 8: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group08_deltas.pt
+Layer 9:
+  [Error] Skipping layer 9: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group09_deltas.pt
+Layer 10:
+  [Error] Skipping layer 10: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group10_deltas.pt
+Layer 11:
+  [Error] Skipping layer 11: Deltas file not found: /mnt/new_groups/azencot_group/LTX-video/video/41/group11_deltas.pt

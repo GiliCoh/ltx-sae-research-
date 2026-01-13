@@ -1,0 +1,11 @@
+{
+  "run_id_internal": 17960015,
+  "folder_name": "8",
+  "set_name": "Set3_Vary_Both_Same",
+  "run_tag": "Set3_Both_8",
+  "prompt": "",
+  "seed": 1,
+  "sae_feature_id": 15416,
+  "sae_scale_cond": 8,
+  "sae_scale_uncond": 8
+}

@@ -1,0 +1,11 @@
+{
+  "run_id_internal": 17960059,
+  "folder_name": "5",
+  "set_name": "Set4_Vary_Both_Opposite",
+  "run_tag": "Set4_Opposite_5",
+  "prompt": "",
+  "seed": 1000,
+  "sae_feature_id": 2518,
+  "sae_scale_cond": 5,
+  "sae_scale_uncond": -5.0
+}

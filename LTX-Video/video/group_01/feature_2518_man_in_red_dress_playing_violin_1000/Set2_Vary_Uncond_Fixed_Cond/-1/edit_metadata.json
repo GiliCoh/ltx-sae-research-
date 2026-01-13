@@ -1,0 +1,11 @@
+{
+  "run_id_internal": 17960021,
+  "folder_name": "-1",
+  "set_name": "Set2_Vary_Uncond_Fixed_Cond",
+  "run_tag": "Set2_Uncond_-1",
+  "prompt": "",
+  "seed": 1000,
+  "sae_feature_id": 2518,
+  "sae_scale_cond": 1,
+  "sae_scale_uncond": -1
+}

@@ -1,0 +1,129 @@
+# steering_config.yaml
+
+sae_base_path: "/home/gilio/LTX-Video/steering_ltx/sae_check_point.json"
+prompt: "A man in a blue shirt is writing in a notebook"
+seed: 123
+
+defaults:
+  mode: "add"      
+  apply_cond: true 
+  apply_uncond: false
+
+interventions:
+  - group_idx: 0
+    active_steps: "all"
+    features:
+      - id: 5838
+        strength: -6.0
+      - id: 11327
+        strength: -6.0
+      - id: 3977
+        strength: -6.0
+
+  - group_idx: 1
+    active_steps: "all"
+    features:
+      - id: 1278
+        strength: -6.0
+      - id: 4036
+        strength: -6.0
+      - id: 5876
+        strength: -6.0
+  - group_idx: 2
+    active_steps: "all"
+    features:
+      - id: 3639
+        strength: -6.0
+      - id: 2901
+        strength: -6.0
+      - id: 8713
+        strength: -6.0
+
+  - group_idx: 3
+    active_steps: "all" 
+    features:
+      - id: 3266
+        strength: -6.0
+      - id: 11070
+        strength: -6.0
+      - id: 2220
+        strength: -6.0
+  - group_idx: 4
+    active_steps: "all"
+    features:
+      - id: 12436
+        strength: -6.0
+      - id: 14276
+        strength: -6.0
+      - id: 9284
+        strength: -6.0
+  - group_idx: 5
+    active_steps: "all"
+    features:
+      - id: 14464
+        strength: -6.0
+      - id: 8557
+        strength: -6.0
+      - id: 15921
+        strength: -6.0
+
+
+  - group_idx: 6
+    active_steps: "all" 
+    features:
+      - id: 9573
+        strength: -6.0
+      - id: 9601
+        strength: -6.0
+      - id: 8175
+        strength: -6.0
+
+  - group_idx: 7
+    active_steps: "all" 
+    features:
+      - id: 1926
+        strength: -6.0
+      - id: 12406
+        strength: -6.0
+      - id: 16065
+        strength: -6.0
+
+  - group_idx: 8
+    active_steps: "all" 
+    features:
+      - id: 16077
+        strength: -6.0
+      - id: 5335
+        strength: -6.0
+      - id: 7944
+        strength: -6.0
+
+  - group_idx: 9
+    active_steps: "all" 
+    features:
+      - id: 12270
+        strength: -6.0
+      - id: 7623
+        strength: -6.0
+      - id: 1176
+        strength: -6.0
+        
+  - group_idx: 10
+    active_steps: "all" 
+    features:
+      - id: 1253
+        strength: -6.0
+      - id: 1038
+        strength: -6.0
+      - id: 846
+        strength: -6.0
+
+  - group_idx: 11
+    active_steps: "all" 
+    features:
+      - id: 7554
+        strength: -6.0
+      - id: 13629
+        strength: -6.0
+      - id: 8416
+        strength: -6.0

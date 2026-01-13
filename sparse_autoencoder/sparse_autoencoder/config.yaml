@@ -1,0 +1,13 @@
+external_npy: "flickr30k_clip_l14/flickr30k_img_emb_clip_l14.f16.npy"
+
+# קונפיגורציה של הדאטאלודר
+loader_batch: 8192
+loader_workers: 4
+memmap: true
+
+d_model: 768       # גודל אימבדינגים
+n_dirs: 12288      # מספר פיצ'רים ב-SAE
+k: 32              # Top-k
+auxk: 256
+bs: 16384         # Batch size כולל
+lr: 0.0001

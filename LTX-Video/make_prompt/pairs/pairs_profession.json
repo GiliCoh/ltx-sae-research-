@@ -1,0 +1,1214 @@
+[
+  {
+    "id_source": 10058,
+    "id_target": 10059,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10103,
+    "id_target": 10104,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10133,
+    "id_target": 10134,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10208,
+    "id_target": 10209,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10268,
+    "id_target": 10269,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10283,
+    "id_target": 10284,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10328,
+    "id_target": 10329,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10418,
+    "id_target": 10419,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10433,
+    "id_target": 10434,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10478,
+    "id_target": 10479,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10553,
+    "id_target": 10554,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10583,
+    "id_target": 10584,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10598,
+    "id_target": 10599,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10613,
+    "id_target": 10614,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10628,
+    "id_target": 10629,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10643,
+    "id_target": 10644,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10673,
+    "id_target": 10674,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10703,
+    "id_target": 10704,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10763,
+    "id_target": 10764,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10883,
+    "id_target": 10884,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10928,
+    "id_target": 10929,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 10958,
+    "id_target": 10959,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 10988,
+    "id_target": 10989,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11018,
+    "id_target": 11019,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11063,
+    "id_target": 11064,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 11108,
+    "id_target": 11109,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11138,
+    "id_target": 11139,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 11273,
+    "id_target": 11274,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11363,
+    "id_target": 11364,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11393,
+    "id_target": 11394,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11423,
+    "id_target": 11424,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11453,
+    "id_target": 11454,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 11603,
+    "id_target": 11604,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11633,
+    "id_target": 11634,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11813,
+    "id_target": 11814,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 11858,
+    "id_target": 11859,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 11873,
+    "id_target": 11874,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 11903,
+    "id_target": 11904,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12053,
+    "id_target": 12054,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12098,
+    "id_target": 12099,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12113,
+    "id_target": 12114,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12143,
+    "id_target": 12144,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12263,
+    "id_target": 12264,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12308,
+    "id_target": 12309,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12413,
+    "id_target": 12414,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12488,
+    "id_target": 12489,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12518,
+    "id_target": 12519,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12533,
+    "id_target": 12534,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12593,
+    "id_target": 12594,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12638,
+    "id_target": 12639,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12698,
+    "id_target": 12699,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12713,
+    "id_target": 12714,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12728,
+    "id_target": 12729,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12758,
+    "id_target": 12759,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12773,
+    "id_target": 12774,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12788,
+    "id_target": 12789,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12803,
+    "id_target": 12804,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12833,
+    "id_target": 12834,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 12863,
+    "id_target": 12864,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12938,
+    "id_target": 12939,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 12983,
+    "id_target": 12984,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13028,
+    "id_target": 13029,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13058,
+    "id_target": 13059,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13073,
+    "id_target": 13074,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13088,
+    "id_target": 13089,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13103,
+    "id_target": 13104,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13118,
+    "id_target": 13119,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13133,
+    "id_target": 13134,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13148,
+    "id_target": 13149,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13178,
+    "id_target": 13179,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13223,
+    "id_target": 13224,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13253,
+    "id_target": 13254,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13343,
+    "id_target": 13344,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13358,
+    "id_target": 13359,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13388,
+    "id_target": 13389,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13448,
+    "id_target": 13449,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13478,
+    "id_target": 13479,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13508,
+    "id_target": 13509,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13538,
+    "id_target": 13539,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13598,
+    "id_target": 13599,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13658,
+    "id_target": 13659,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13688,
+    "id_target": 13689,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13718,
+    "id_target": 13719,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13733,
+    "id_target": 13734,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13853,
+    "id_target": 13854,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13913,
+    "id_target": 13914,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13928,
+    "id_target": 13929,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 13973,
+    "id_target": 13974,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 13988,
+    "id_target": 13989,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14033,
+    "id_target": 14034,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14048,
+    "id_target": 14049,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14063,
+    "id_target": 14064,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14078,
+    "id_target": 14079,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14138,
+    "id_target": 14139,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14198,
+    "id_target": 14199,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14243,
+    "id_target": 14244,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14318,
+    "id_target": 14319,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14348,
+    "id_target": 14349,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14393,
+    "id_target": 14394,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14423,
+    "id_target": 14424,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14438,
+    "id_target": 14439,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14513,
+    "id_target": 14514,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14528,
+    "id_target": 14529,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14588,
+    "id_target": 14589,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14603,
+    "id_target": 14604,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14618,
+    "id_target": 14619,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14633,
+    "id_target": 14634,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14648,
+    "id_target": 14649,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14678,
+    "id_target": 14679,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14693,
+    "id_target": 14694,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14708,
+    "id_target": 14709,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14723,
+    "id_target": 14724,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14798,
+    "id_target": 14799,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14843,
+    "id_target": 14844,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 14873,
+    "id_target": 14874,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14933,
+    "id_target": 14934,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 14978,
+    "id_target": 14979,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15038,
+    "id_target": 15039,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15068,
+    "id_target": 15069,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15098,
+    "id_target": 15099,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15143,
+    "id_target": 15144,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15203,
+    "id_target": 15204,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15233,
+    "id_target": 15234,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15323,
+    "id_target": 15324,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15383,
+    "id_target": 15384,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15413,
+    "id_target": 15414,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15428,
+    "id_target": 15429,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15473,
+    "id_target": 15474,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15593,
+    "id_target": 15594,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15608,
+    "id_target": 15609,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15623,
+    "id_target": 15624,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15668,
+    "id_target": 15669,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15713,
+    "id_target": 15714,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15803,
+    "id_target": 15804,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 15878,
+    "id_target": 15879,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15968,
+    "id_target": 15969,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 15983,
+    "id_target": 15984,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16028,
+    "id_target": 16029,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16058,
+    "id_target": 16059,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16088,
+    "id_target": 16089,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16133,
+    "id_target": 16134,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16163,
+    "id_target": 16164,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16178,
+    "id_target": 16179,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16223,
+    "id_target": 16224,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16238,
+    "id_target": 16239,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16268,
+    "id_target": 16269,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16328,
+    "id_target": 16329,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16358,
+    "id_target": 16359,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16388,
+    "id_target": 16389,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16433,
+    "id_target": 16434,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16463,
+    "id_target": 16464,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16478,
+    "id_target": 16479,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16493,
+    "id_target": 16494,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16538,
+    "id_target": 16539,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16553,
+    "id_target": 16554,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16583,
+    "id_target": 16584,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16598,
+    "id_target": 16599,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16673,
+    "id_target": 16674,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 16733,
+    "id_target": 16734,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 16838,
+    "id_target": 16839,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17018,
+    "id_target": 17019,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17033,
+    "id_target": 17034,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17078,
+    "id_target": 17079,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17153,
+    "id_target": 17154,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17168,
+    "id_target": 17169,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17183,
+    "id_target": 17184,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17198,
+    "id_target": 17199,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17303,
+    "id_target": 17304,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17378,
+    "id_target": 17379,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17453,
+    "id_target": 17454,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17483,
+    "id_target": 17484,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17588,
+    "id_target": 17589,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17603,
+    "id_target": 17604,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17648,
+    "id_target": 17649,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17663,
+    "id_target": 17664,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17693,
+    "id_target": 17694,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17738,
+    "id_target": 17739,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17753,
+    "id_target": 17754,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17843,
+    "id_target": 17844,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 17888,
+    "id_target": 17889,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17918,
+    "id_target": 17919,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17933,
+    "id_target": 17934,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 17963,
+    "id_target": 17964,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18008,
+    "id_target": 18009,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18038,
+    "id_target": 18039,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18053,
+    "id_target": 18054,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18083,
+    "id_target": 18084,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18173,
+    "id_target": 18174,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18218,
+    "id_target": 18219,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18248,
+    "id_target": 18249,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18263,
+    "id_target": 18264,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18308,
+    "id_target": 18309,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18443,
+    "id_target": 18444,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18563,
+    "id_target": 18564,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18578,
+    "id_target": 18579,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18653,
+    "id_target": 18654,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18668,
+    "id_target": 18669,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18698,
+    "id_target": 18699,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18743,
+    "id_target": 18744,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18773,
+    "id_target": 18774,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  },
+  {
+    "id_source": 18818,
+    "id_target": 18819,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_firefighter"
+  },
+  {
+    "id_source": 18848,
+    "id_target": 18849,
+    "comparison_type": "subject_swap",
+    "diff": "person_to_police officer"
+  }
+]

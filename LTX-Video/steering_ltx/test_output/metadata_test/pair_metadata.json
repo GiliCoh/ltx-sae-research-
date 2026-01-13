@@ -1,0 +1,9 @@
+{
+  "pair_id": "10058_to_10059",
+  "source_id": 10058,
+  "target_id": 10059,
+  "source_prompt": "A person playing guitar",
+  "target_prompt": "A firefighter playing guitar",
+  "source_seed": 703908,
+  "diff": "person_to_firefighter"
+}

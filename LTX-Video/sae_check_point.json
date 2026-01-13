@@ -1,0 +1,50 @@
+[
+    {
+        "group": "group_00",
+        "path": "/home/gilio/sparse_autoencoder/group/group00/ltx-sae__sae_d4096_k128_new_group00/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_01",
+        "path": "/home/gilio/sparse_autoencoder/group/group01/ltx-sae__sae_d4096/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_02",
+        "path": "/home/gilio/sparse_autoencoder/group/group02/ltx-sae__sae_d4096_k128_new_group02__20251210_150314/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_03",
+        "path": "/home/gilio/sparse_autoencoder/group/group03/ltx-sae__sae_d4096_k128_new_group03__20251231_152816/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_04",
+        "path": "/home/gilio/sparse_autoencoder/group/group04/ltx-sae__sae_d4096_k128_new_group04__20251210_222503/checkpoints/sae_epoch_003.pt"
+    },
+    {
+        "group": "group_05",
+        "path": "/home/gilio/sparse_autoencoder/group/group05/ltx-sae__sae_d4096_k128_group05__20251123_175301/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_06",
+        "path": "/home/gilio/sparse_autoencoder/group/group06/ltx-sae__sae_d4096_k128_group06__20251123_180318/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_07",
+        "path": "/home/gilio/sparse_autoencoder/group/group07/ltx-sae__sae_d4096_k128_group07__20251124_105543/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_08",
+        "path": "/home/gilio/sparse_autoencoder/group/group08/ltx-sae__sae_d4096_k128_group08__20251124_105547/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_09",
+        "path": "/home/gilio/sparse_autoencoder/group/group09/ltx-sae__sae_d4096_k128_group09__20251124_114536/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_10",
+        "path": "/home/gilio/sparse_autoencoder/group/group10/ltx-sae__sae_d4096_k128_new_group10__20260103_103849/checkpoints/sae_epoch_004.pt"
+    },
+    {
+        "group": "group_11",
+        "path": "/home/gilio/sparse_autoencoder/group/group11/ltx-sae__sae_d4096_k128_group11__20251123_174901/checkpoints/sae_epoch_004.pt"
+    }
+]

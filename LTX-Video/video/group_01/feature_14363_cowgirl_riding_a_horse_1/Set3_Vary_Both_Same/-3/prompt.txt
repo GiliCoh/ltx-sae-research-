@@ -1,0 +1,3 @@
+Prompt: A cowgirl is riding a horse.
+Negative Prompt: worst quality, inconsistent motion, blurry, jittery, distorted
+Video ID: -3

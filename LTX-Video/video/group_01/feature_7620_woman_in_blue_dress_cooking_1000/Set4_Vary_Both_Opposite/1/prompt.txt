@@ -1,0 +1,3 @@
+Prompt: A woman in a blue dress is cooking.
+Negative Prompt: worst quality, inconsistent motion, blurry, jittery, distorted
+Video ID: 1

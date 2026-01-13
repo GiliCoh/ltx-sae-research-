@@ -1,0 +1,114 @@
+sae_base_path: /home/gilio/LTX-Video/steering_ltx/sae_check_point.json
+defaults:
+  mode: add
+  apply_cond: true
+  apply_uncond: false
+interventions:
+- group_idx: 1
+  active_steps: all
+  features:
+  - id: 15275
+    strength: 2.0
+  - id: 8338
+    strength: 2.0
+  - id: 6068
+    strength: 2.0
+- group_idx: 2
+  active_steps: all
+  features:
+  - id: 4723
+    strength: 2.0
+  - id: 6022
+    strength: 2.0
+  - id: 8677
+    strength: 2.0
+- group_idx: 3
+  active_steps: all
+  features:
+  - id: 14428
+    strength: 2.0
+  - id: 1802
+    strength: 2.0
+  - id: 1199
+    strength: 2.0
+- group_idx: 4
+  active_steps: all
+  features:
+  - id: 7917
+    strength: 2.0
+  - id: 16111
+    strength: 2.0
+  - id: 10618
+    strength: 2.0
+- group_idx: 5
+  active_steps: all
+  features:
+  - id: 2763
+    strength: 2.0
+  - id: 1876
+    strength: 2.0
+  - id: 876
+    strength: 2.0
+- group_idx: 6
+  active_steps: all
+  features:
+  - id: 14075
+    strength: 2.0
+  - id: 10727
+    strength: 2.0
+  - id: 8530
+    strength: 2.0
+- group_idx: 7
+  active_steps: all
+  features:
+  - id: 4650
+    strength: 2.0
+  - id: 8077
+    strength: 2.0
+  - id: 10046
+    strength: 2.0
+- group_idx: 8
+  active_steps: all
+  features:
+  - id: 14430
+    strength: 2.0
+  - id: 7921
+    strength: 2.0
+  - id: 7333
+    strength: 2.0
+- group_idx: 9
+  active_steps: all
+  features:
+  - id: 6820
+    strength: 2.0
+  - id: 680
+    strength: 2.0
+  - id: 777
+    strength: 2.0
+- group_idx: 10
+  active_steps: all
+  features:
+  - id: 7178
+    strength: 2.0
+  - id: 1095
+    strength: 2.0
+  - id: 947
+    strength: 2.0
+- group_idx: 11
+  active_steps: all
+  features:
+  - id: 9390
+    strength: 2.0
+  - id: 4403
+    strength: 2.0
+  - id: 13682
+    strength: 2.0
+- group_idx: 12
+  active_steps: all
+  features:
+  - id: 11916
+    strength: 2.0
+  - id: 8537
+    strength: 2.0
+  - id: 1735
+    strength: 2.0

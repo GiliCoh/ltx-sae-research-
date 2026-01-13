@@ -1,0 +1,66 @@
+# steering_config.yaml
+
+sae_base_path: "/home/gilio/LTX-Video/steering_ltx/sae_check_point.json"
+
+defaults:
+  mode: "add"      
+  apply_cond: true 
+  apply_uncond: false
+
+interventions:
+  - group_idx: 1
+    active_steps: "all"
+    features:
+      - id: 1240
+        strength: 3.5
+      - id: 50
+        strength: -2.0 
+
+
+  - group_idx: 4
+    active_steps: "all" 
+    features:
+      - id: 899
+        strength: 6.0
+
+  - group_idx: 5
+    active_steps: "all" 
+    features:
+      - id: 1000
+        strength: 6.0
+
+  - group_idx: 6
+    active_steps: "all" 
+    features:
+      - id: 1001
+        strength: 6.0
+
+  - group_idx: 7
+    active_steps: "all" 
+    features:
+      - id: 1002
+        strength: 6.0   
+
+  - group_idx: 8
+    active_steps: "all" 
+    features:
+      - id: 1003
+        strength: 6.0
+
+  - group_idx: 9
+    active_steps: "all" 
+    features:
+      - id: 1004
+        strength: 6.0
+        
+  - group_idx: 10
+    active_steps: "all" 
+    features:
+      - id: 1005
+        strength: 6.0
+
+  - group_idx: 11
+    active_steps: "all" 
+    features:
+      - id: 1006
+        strength: 6.0

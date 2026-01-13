@@ -1,0 +1,33 @@
+================================================================================
+BENCHMARK METRICS REPORT
+================================================================================
+
+SUMMARY STATISTICS
+--------------------------------------------------------------------------------
+Total videos evaluated: 314
+Videos with LPIPS scores: 0
+Videos with X-CLIP scores: 0
+
+METRICS BY TOP-K
+--------------------------------------------------------------------------------
+      lpips           xclip          
+       mean std count  mean std count
+top_k                                
+1       NaN NaN     0   NaN NaN     0
+3       NaN NaN     0   NaN NaN     0
+5       NaN NaN     0   NaN NaN     0
+10      NaN NaN     0   NaN NaN     0
+
+METRICS BY STRENGTH
+--------------------------------------------------------------------------------
+         lpips           xclip          
+          mean std count  mean std count
+strength                                
+-5.0       NaN NaN     0   NaN NaN     0
+ 0.0       NaN NaN     0   NaN NaN     0
+ 1.0       NaN NaN     0   NaN NaN     0
+ 5.0       NaN NaN     0   NaN NaN     0
+ 10.0      NaN NaN     0   NaN NaN     0
+
+BEST CONFIGURATIONS (Low LPIPS, High X-CLIP)
+--------------------------------------------------------------------------------

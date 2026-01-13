@@ -1,0 +1,1226 @@
+[
+  {
+    "id_source": 10028,
+    "id_target": 10029,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10088,
+    "id_target": 10089,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10148,
+    "id_target": 10149,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10163,
+    "id_target": 10164,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10178,
+    "id_target": 10179,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10193,
+    "id_target": 10194,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10298,
+    "id_target": 10299,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10313,
+    "id_target": 10314,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10343,
+    "id_target": 10344,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10358,
+    "id_target": 10359,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10388,
+    "id_target": 10389,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10463,
+    "id_target": 10464,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10523,
+    "id_target": 10524,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10658,
+    "id_target": 10659,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10718,
+    "id_target": 10719,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10733,
+    "id_target": 10734,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10748,
+    "id_target": 10749,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10778,
+    "id_target": 10779,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10793,
+    "id_target": 10794,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10808,
+    "id_target": 10809,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10838,
+    "id_target": 10839,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10868,
+    "id_target": 10869,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10913,
+    "id_target": 10914,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 10943,
+    "id_target": 10944,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 10973,
+    "id_target": 10974,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11003,
+    "id_target": 11004,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11048,
+    "id_target": 11049,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11168,
+    "id_target": 11169,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11288,
+    "id_target": 11289,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11483,
+    "id_target": 11484,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11498,
+    "id_target": 11499,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11513,
+    "id_target": 11514,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11528,
+    "id_target": 11529,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11543,
+    "id_target": 11544,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11588,
+    "id_target": 11589,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11618,
+    "id_target": 11619,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11648,
+    "id_target": 11649,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11678,
+    "id_target": 11679,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11708,
+    "id_target": 11709,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11723,
+    "id_target": 11724,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11798,
+    "id_target": 11799,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 11888,
+    "id_target": 11889,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11933,
+    "id_target": 11934,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 11993,
+    "id_target": 11994,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 12068,
+    "id_target": 12069,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 12083,
+    "id_target": 12084,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12158,
+    "id_target": 12159,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 12188,
+    "id_target": 12189,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12248,
+    "id_target": 12249,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 12278,
+    "id_target": 12279,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12293,
+    "id_target": 12294,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12323,
+    "id_target": 12324,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12368,
+    "id_target": 12369,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12383,
+    "id_target": 12384,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12398,
+    "id_target": 12399,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12473,
+    "id_target": 12474,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12548,
+    "id_target": 12549,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12563,
+    "id_target": 12564,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12608,
+    "id_target": 12609,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12623,
+    "id_target": 12624,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12653,
+    "id_target": 12654,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 12878,
+    "id_target": 12879,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 12908,
+    "id_target": 12909,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 12968,
+    "id_target": 12969,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13043,
+    "id_target": 13044,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13238,
+    "id_target": 13239,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13268,
+    "id_target": 13269,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13313,
+    "id_target": 13314,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13328,
+    "id_target": 13329,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13403,
+    "id_target": 13404,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13433,
+    "id_target": 13434,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13493,
+    "id_target": 13494,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13553,
+    "id_target": 13554,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13568,
+    "id_target": 13569,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13583,
+    "id_target": 13584,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13628,
+    "id_target": 13629,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13673,
+    "id_target": 13674,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13703,
+    "id_target": 13704,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13748,
+    "id_target": 13749,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13793,
+    "id_target": 13794,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13838,
+    "id_target": 13839,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 13868,
+    "id_target": 13869,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13883,
+    "id_target": 13884,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 13898,
+    "id_target": 13899,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14003,
+    "id_target": 14004,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14018,
+    "id_target": 14019,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14093,
+    "id_target": 14094,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14108,
+    "id_target": 14109,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14123,
+    "id_target": 14124,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14228,
+    "id_target": 14229,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14288,
+    "id_target": 14289,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14303,
+    "id_target": 14304,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14363,
+    "id_target": 14364,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14453,
+    "id_target": 14454,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14483,
+    "id_target": 14484,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14498,
+    "id_target": 14499,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14543,
+    "id_target": 14544,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14558,
+    "id_target": 14559,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14573,
+    "id_target": 14574,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14663,
+    "id_target": 14664,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14738,
+    "id_target": 14739,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14768,
+    "id_target": 14769,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14813,
+    "id_target": 14814,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14858,
+    "id_target": 14859,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 14888,
+    "id_target": 14889,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 14903,
+    "id_target": 14904,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15008,
+    "id_target": 15009,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15023,
+    "id_target": 15024,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15053,
+    "id_target": 15054,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15083,
+    "id_target": 15084,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15128,
+    "id_target": 15129,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15158,
+    "id_target": 15159,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15218,
+    "id_target": 15219,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15263,
+    "id_target": 15264,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15338,
+    "id_target": 15339,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15353,
+    "id_target": 15354,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15368,
+    "id_target": 15369,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15398,
+    "id_target": 15399,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15458,
+    "id_target": 15459,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15488,
+    "id_target": 15489,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15503,
+    "id_target": 15504,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15518,
+    "id_target": 15519,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15563,
+    "id_target": 15564,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15578,
+    "id_target": 15579,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15638,
+    "id_target": 15639,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15653,
+    "id_target": 15654,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15683,
+    "id_target": 15684,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15743,
+    "id_target": 15744,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15788,
+    "id_target": 15789,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15818,
+    "id_target": 15819,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15833,
+    "id_target": 15834,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15893,
+    "id_target": 15894,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 15938,
+    "id_target": 15939,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 15953,
+    "id_target": 15954,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16073,
+    "id_target": 16074,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16103,
+    "id_target": 16104,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 16118,
+    "id_target": 16119,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16193,
+    "id_target": 16194,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16208,
+    "id_target": 16209,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16253,
+    "id_target": 16254,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 16343,
+    "id_target": 16344,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16373,
+    "id_target": 16374,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16448,
+    "id_target": 16449,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 16568,
+    "id_target": 16569,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16643,
+    "id_target": 16644,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16703,
+    "id_target": 16704,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16748,
+    "id_target": 16749,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 16823,
+    "id_target": 16824,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16883,
+    "id_target": 16884,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 16898,
+    "id_target": 16899,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 16913,
+    "id_target": 16914,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16928,
+    "id_target": 16929,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 16958,
+    "id_target": 16959,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 16973,
+    "id_target": 16974,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17003,
+    "id_target": 17004,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17063,
+    "id_target": 17064,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17123,
+    "id_target": 17124,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17213,
+    "id_target": 17214,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17228,
+    "id_target": 17229,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17273,
+    "id_target": 17274,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17348,
+    "id_target": 17349,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17363,
+    "id_target": 17364,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17393,
+    "id_target": 17394,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17423,
+    "id_target": 17424,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17438,
+    "id_target": 17439,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17498,
+    "id_target": 17499,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17513,
+    "id_target": 17514,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17543,
+    "id_target": 17544,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17573,
+    "id_target": 17574,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17618,
+    "id_target": 17619,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17633,
+    "id_target": 17634,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17723,
+    "id_target": 17724,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17768,
+    "id_target": 17769,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17798,
+    "id_target": 17799,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17813,
+    "id_target": 17814,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17858,
+    "id_target": 17859,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 17978,
+    "id_target": 17979,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 17993,
+    "id_target": 17994,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18023,
+    "id_target": 18024,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18143,
+    "id_target": 18144,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18158,
+    "id_target": 18159,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18188,
+    "id_target": 18189,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18203,
+    "id_target": 18204,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18233,
+    "id_target": 18234,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18278,
+    "id_target": 18279,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18293,
+    "id_target": 18294,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18338,
+    "id_target": 18339,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18383,
+    "id_target": 18384,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18398,
+    "id_target": 18399,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18488,
+    "id_target": 18489,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18503,
+    "id_target": 18504,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18518,
+    "id_target": 18519,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18533,
+    "id_target": 18534,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18548,
+    "id_target": 18549,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18593,
+    "id_target": 18594,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18683,
+    "id_target": 18684,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18713,
+    "id_target": 18714,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18728,
+    "id_target": 18729,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18833,
+    "id_target": 18834,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18863,
+    "id_target": 18864,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  },
+  {
+    "id_source": 18893,
+    "id_target": 18894,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18908,
+    "id_target": 18909,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18983,
+    "id_target": 18984,
+    "comparison_type": "subject_swap",
+    "diff": "boy_to_girl"
+  },
+  {
+    "id_source": 18998,
+    "id_target": 18999,
+    "comparison_type": "subject_swap",
+    "diff": "man_to_woman"
+  }
+]
